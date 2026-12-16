@@ -4,7 +4,7 @@ import type { Recipe } from "../data/recipes";
 
 export default function RecipeCard({ recipe }: { recipe: Recipe }) {
   return (
-    <Link href={`/recipes/${recipe.id}`} className="card">
+    <Link href={`/recipe/${recipe.id}`} className="card">
       <div className="card-art">{recipe.emoji}</div>
 
       <h3>{recipe.title}</h3>
