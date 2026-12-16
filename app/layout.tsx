@@ -3,8 +3,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "NextBites",
-  description: "Discover delicious recipes with NextBites",
+  title: "NextBites | Discover Delicious Recipes",
+  description:
+    "Explore delicious recipes from around the world. Find your next favourite meal with NextBites.",
 };
 
 export default function RootLayout({
@@ -15,12 +16,22 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <nav className="navbar">
-          <h2>🍽️ NextBites</h2>
-          <span>Discover delicious recipes</span>
-        </nav>
+        <header className="site-header">
+          <div className="header-container">
+            <a href="/" className="logo">
+              🍽️ NextBites
+            </a>
+            <span className="header-tagline">
+              Discover. Cook. Enjoy.
+            </span>
+          </div>
+        </header>
 
         {children}
+
+        <footer className="site-footer">
+          <p>© 2026 NextBites. Made with ❤️ for food lovers.</p>
+        </footer>
       </body>
     </html>
   );
